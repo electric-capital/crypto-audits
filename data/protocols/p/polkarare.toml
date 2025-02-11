@@ -1,0 +1,7 @@
+# Protocol Level Information
+title = "polkarare"
+website = "https://polkarare.com/"
+
+# Audits
+[[audit]]
+url = "https://github.com/Quillhash/QuillAudit_Reports/blob/master/PolkaRare%20Smart%20Contract%20Audit%20Report%20-%20QuillAudits.pdf"
