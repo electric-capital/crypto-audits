@@ -1,0 +1,7 @@
+# Protocol Level Information
+title = "rhino-exchange"
+website = "https://rhino.fi/"
+
+# Audits
+[[audit]]
+url = "https://docs.rhino.fi/audits"

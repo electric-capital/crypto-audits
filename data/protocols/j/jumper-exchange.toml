@@ -1,0 +1,7 @@
+# Protocol Level Information
+title = "jumper-exchange"
+website = "https://jumper.exchange/"
+
+# Audits
+[[audit]]
+url = "https://docs.jumper.exchange/audits"
