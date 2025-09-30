@@ -1,0 +1,10 @@
+# Protocol Level Information
+title = "uniswap"
+website = "https://uniswap.org/"
+
+# Audits
+[[audit]]
+url = "https://blog.openzeppelin.com/uniswap-audit"
+
+[[audit]]
+url = "https://consensys.net/blog/news/consensys-diligence-audit-report-uniswap-v3/"
