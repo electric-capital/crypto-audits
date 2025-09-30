@@ -1,0 +1,7 @@
+# Protocol Level Information
+title = "relay"
+website = "https://relay.link/"
+
+# Audits
+[[audit]]
+url = "https://docs.relay.link/audits"
